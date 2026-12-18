@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 160" width="540" height="160" role="img" aria-label="A.L.I.Ce. Rovigo ODV — Associazione per la Lotta all'Ictus Cerebrale">
+  <!-- Placeholder vector emblem inspired by A.L.I.Ce. Italia ODV. Replace with official high-res PNG/SVG from National HQ when available. -->
+  <g transform="translate(8, 12)">
+    <!-- Stylized brain / oval contour -->
+    <path d="M22,68 C16,32 54,6 108,8 C162,10 198,32 192,62 C188,84 166,98 134,100 C118,101 108,95 98,97 C82,100 62,104 42,96 C28,90 24,80 22,68 Z"
+          fill="#ffffff" stroke="#003c71" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Inner stylized curve -->
+    <path d="M98,97 C86,86 90,62 114,58 C134,54 156,64 154,84"
+          fill="none" stroke="#003c71" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Colorful A L I C e letters -->
+    <text x="40" y="72" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="34" fill="#d92b2b" transform="rotate(-14 48 64)">A</text>
+    <text x="72" y="47" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="30" fill="#f2c40f" transform="rotate(-5 78 40)">L</text>
+    <text x="103" y="42" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="30" fill="#0cb8b6">I</text>
+    <text x="132" y="54" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="30" fill="#eb6609" transform="rotate(12 140 46)">C</text>
+    <text x="115" y="88" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="32" fill="#0077c8">e</text>
+  </g>
+  <!-- Wordmark -->
+  <g transform="translate(216, 20)">
+    <text x="0" y="42" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="36" fill="#003c71" letter-spacing="0.5">A.L.I.Ce. Rovigo</text>
+    <rect x="0" y="54" width="68" height="24" rx="4" fill="#0cb8b6"/>
+    <text x="34" y="71" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff" letter-spacing="1">O.D.V.</text>
+    <text x="78" y="71" font-family="Montserrat, Arial, sans-serif" font-weight="600" font-size="14" fill="#003c71" letter-spacing="0.4">SEZIONE PROVINCIALE</text>
+    <text x="0" y="102" font-family="Montserrat, Arial, sans-serif" font-weight="400" font-size="15.5" fill="#444444">Associazione per la Lotta all'Ictus Cerebrale</text>
+  </g>
+</svg>

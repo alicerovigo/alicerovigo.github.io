@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A.L.I.Ce. Rovigo ODV — Confronto Proposte Sito Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --blue:#003c71; --teal:#0cb8b6; --orange:#eb6609; --bg:#f4f7fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Source Sans 3', system-ui, sans-serif; background:var(--bg); color:#2d3748; line-height:1.6; }
+    header { background:var(--blue); color:#fff; padding:2.5rem 1.25rem; text-align:center; }
+    header h1 { margin:0 0 0.5rem; font-family:'Montserrat', sans-serif; font-size:clamp(1.6rem,3vw,2.3rem); text-transform:uppercase; }
+    header p { margin:0 auto; max-width:740px; opacity:0.9; font-size:1.05rem; }
+    .wrap { max-width:1120px; margin:2.5rem auto 3.5rem; padding:0 1.25rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:1.75rem; }
+    .card { background:#fff; border-radius:14px; overflow:hidden; border:1px solid #dde6ef; box-shadow:0 10px 28px rgba(0,60,113,0.08); display:flex; flex-direction:column; }
+    .card__top { padding:1.5rem 1.75rem; color:#fff; }
+    .card__top--nat { background:linear-gradient(120deg, var(--blue), #005499); border-top:6px solid var(--orange); }
+    .card__top--ind { background:linear-gradient(120deg, #003c71, var(--teal)); border-top:6px solid var(--teal); }
+    .tag { display:inline-block; font-family:'Montserrat', sans-serif; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:0.25rem 0.65rem; border-radius:999px; background:rgba(255,255,255,0.2); margin-bottom:0.65rem; }
+    .card__top h2 { margin:0 0 0.35rem; font-family:'Montserrat', sans-serif; font-size:1.35rem; }
+    .card__top p { margin:0; opacity:0.92; font-size:0.95rem; }
+    .card__body { padding:1.6rem 1.75rem 1.85rem; flex:1; display:flex; flex-direction:column; }
+    .card__body ul { padding-left:1.2rem; margin:0 0 1.5rem; flex:1; }
+    .card__body li { margin-bottom:0.5rem; }
+    .btn { display:inline-block; text-align:center; padding:0.85rem 1.4rem; border-radius:10px; font-family:'Montserrat', sans-serif; font-weight:700; font-size:0.9rem; text-transform:uppercase; text-decoration:none; color:#fff; transition:filter 180ms ease; }
+    .btn:hover { filter:brightness(0.92); }
+    .btn--blue { background:var(--blue); }
+    .btn--teal { background:var(--teal); }
+    .note { margin-top:2rem; background:#fff; border-left:5px solid var(--teal); padding:1.15rem 1.4rem; border-radius:8px; border:1px solid #dde6ef; border-left-width:5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>A.L.I.Ce. Rovigo ODV &mdash; Anteprima Opzioni Sito Statico</h1>
+    <p>Due proposte statiche pronte per hosting gratuito su <strong>Cloudflare Pages</strong> con dominio <code>alicerovigo.com</code> (~10&nbsp;&euro;/anno, 0&nbsp;&euro; hosting) e pubblicazione eventi semplice per volontari via <strong>Pages CMS</strong>.</p>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <section class="card">
+        <div class="card__top card__top--nat">
+          <span class="tag">Opzione 1 &bull; Consigliata &bull; Pronta per Pages CMS</span>
+          <h2>Replica Fedele Template Nazionale</h2>
+          <p>Stile ufficiale <code>aliceitalia.org</code> con editor eventi per volontari (<code>.pages.yml</code>)</p>
+        </div>
+        <div class="card__body">
+          <ul>
+            <li><strong>Struttura istituzionale completa:</strong> barra arancione nazionale in alto, header con 5 icone utility + ricerca interattiva, menu verde <code>#0cb8b6</code> con dropdown.</li>
+            <li><strong>7 pagine complete:</strong> Home, Chi siamo (Organigramma/Statuto/Bilancio), Servizi e Attività, Notizie (con filtro + lettura articolo completo), Sostienici, Contatti, Privacy.</li>
+            <li><strong>Pubblicazione eventi no-code:</strong> già predisposta con <code>.pages.yml</code> e <code>content/notizie.json</code> per pubblicare 1–2 eventi al mese da <em>Pages CMS</em> (gratis, senza account GitHub per i volontari).</li>
+            <li><strong>Responsive desktop &amp; mobile</strong> con zero cookie di tracciamento.</li>
+          </ul>
+          <a class="btn btn--blue" href="option-1-national/index.html">Apri Opzione 1 (Template Nazionale) &rarr;</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card__top card__top--ind">
+          <span class="tag">Opzione 2 &bull; Indipendente stile Ferrara</span>
+          <h2>Stile Indipendente (Ispirato a Ferrara)</h2>
+          <p>Ispirato ad <code>aliceferrara.org</code> (Zerif Lite) modernizzato nei colori A.L.I.Ce.</p>
+        </div>
+        <div class="card__body">
+          <ul>
+            <li><strong>Navbar singola pulita e sticky</strong> con pillola verso <em>A.L.I.Ce. Italia</em> e navigazione scorrevole a sezioni.</li>
+            <li><strong>Hero fotografico ampio</strong> con i due pulsanti CTA in evidenza (Attività + 5x1000) e avviso emergenza 112.</li>
+            <li><strong>4 pilastri circolari</strong> (<em>Cos&rsquo;è l&rsquo;ictus, Prevenire e curare, Diventa volontario, Sostienici</em>), fascia blu <em>Chi siamo</em>, griglia BE FAST, fascia 5x1000 con copia CF, notizie e form contatti integrato.</li>
+            <li><strong>Ideale se:</strong> vuoi un sito autonomo moderno, immediato e molto narrativo pur restando riconoscibile nella rete A.L.I.Ce.</li>
+          </ul>
+          <a class="btn btn--teal" href="option-2-independent-ferrara/index.html">Apri Opzione 2 (Stile Ferrara) &rarr;</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="note">
+      <strong>Pronto per <code>alicerovigo.com</code> su Cloudflare Pages:</strong> ciascuna cartella (<code>option-1-national/</code> e <code>option-2-independent-ferrara/</code>) è completamente autonoma (zero build, zero dipendenze, zero cookie di tracciamento). L&rsquo;Opzione 1 include già <code>.pages.yml</code>, <code>content/notizie.json</code> e <code>content/sito.json</code> per aggiornare eventi e dati dell&rsquo;associazione tramite <strong>Pages CMS</strong>. Consulta il file <code>README.md</code> per la guida passo-passo.
+    </div>
+  </main>
+</body>
+</html>

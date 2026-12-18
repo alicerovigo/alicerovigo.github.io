@@ -1,0 +1,88 @@
+media:
+  - name: images
+    label: Foto e Immagini
+    input: assets/img/uploads
+    output: assets/img/uploads
+    extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+  - name: documents
+    label: Documenti PDF (Statuto e Bilanci)
+    input: assets/docs
+    output: assets/docs
+    extensions:
+      - pdf
+
+content:
+  - name: notizie
+    label: Notizie ed Eventi
+    type: file
+    path: content/notizie.json
+    format: json
+    fields:
+      - name: items
+        label: Elenco Notizie ed Eventi (i più recenti in alto)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Titolo
+            type: string
+            required: true
+          - name: date
+            label: Data e Luogo (es. "29 Ottobre 2026 • Rovigo")
+            type: string
+            required: true
+          - name: category
+            label: Categoria
+            type: select
+            default: Eventi e Prevenzione
+            options:
+              values:
+                - Progetti territoriali
+                - Riabilitazione
+                - Eventi e Prevenzione
+                - Argomento del mese
+          - name: image
+            label: Immagine (orizzontale 16:10 consigliata)
+            type: image
+            options:
+              media: images
+          - name: summary
+            label: Breve riassunto (visibile sulla card)
+            type: text
+            required: true
+          - name: body
+            label: Testo completo dell'evento o della notizia
+            type: text
+          - name: featured
+            label: Mostra in Homepage ("Notizie in evidenza")
+            type: boolean
+            default: true
+
+  - name: sito
+    label: Dati Associazione (CF, Indirizzo, IBAN)
+    type: file
+    path: content/sito.json
+    format: json
+    fields:
+      - name: codice_fiscale
+        label: Codice Fiscale (per 5x1000 e footer)
+        type: string
+      - name: indirizzo
+        label: Indirizzo Sede Legale
+        type: string
+      - name: telefono
+        label: Telefono
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: iban
+        label: IBAN per donazioni liberali
+        type: string
+      - name: facebook_url
+        label: Link Pagina Facebook
+        type: string

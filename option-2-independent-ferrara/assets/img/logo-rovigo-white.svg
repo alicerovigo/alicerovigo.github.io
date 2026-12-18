@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img" aria-label="A.L.I.Ce. Rovigo ODV">
+  <g transform="translate(6, 10)">
+    <path d="M18,54 C12,26 44,4 86,6 C128,8 156,26 152,50 C148,68 130,78 106,80 C94,81 86,76 78,78 C66,80 50,84 34,77 C22,72 19,64 18,54 Z"
+          fill="none" stroke="#ffffff" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M78,78 C68,69 72,50 90,46 C106,43 124,52 122,68"
+          fill="none" stroke="#0cb8b6" stroke-width="3" stroke-linecap="round"/>
+    <text x="31" y="57" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="26" fill="#ffffff" transform="rotate(-12 38 50)">A</text>
+    <text x="58" y="38" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="23" fill="#ffffff">L</text>
+    <text x="82" y="34" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="23" fill="#0cb8b6">I</text>
+    <text x="104" y="44" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="23" fill="#ffffff" transform="rotate(10 110 38)">C</text>
+    <text x="90" y="70" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="25" fill="#0cb8b6">e</text>
+  </g>
+  <g transform="translate(174, 24)">
+    <text x="0" y="32" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="26" fill="#ffffff">A.L.I.Ce.</text>
+    <text x="0" y="60" font-family="Montserrat, Arial, sans-serif" font-weight="600" font-size="22" fill="#0cb8b6">Rovigo ODV</text>
+  </g>
+</svg>
