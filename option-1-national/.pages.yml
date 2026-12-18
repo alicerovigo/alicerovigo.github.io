@@ -8,12 +8,14 @@ media:
       - jpeg
       - png
       - webp
+    rename: safe
   - name: documents
     label: Documenti PDF (Statuto e Bilanci)
     input: assets/docs
     output: assets/docs
     extensions:
       - pdf
+    rename: safe
 
 content:
   - name: notizie

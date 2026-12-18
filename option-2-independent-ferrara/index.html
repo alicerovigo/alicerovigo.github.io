@@ -234,8 +234,8 @@
         </div>
         <div class="cf-card">
           <span class="cf-card__label">Codice Fiscale 5 per mille</span>
-          <!-- Sostituire con il Codice Fiscale ufficiale di A.L.I.Ce. Rovigo ODV -->
-          <span class="cf-card__code" data-cf-value>[INSERIRE CODICE FISCALE]</span>
+          <!-- Modificabile anche da Pages CMS (content/sito.json) -->
+          <span class="cf-card__code" data-cf-value data-site-cf>[INSERIRE CODICE FISCALE]</span>
           <button type="button" class="copy-btn" data-copy-cf>Copia Codice Fiscale</button>
         </div>
       </div>
@@ -249,7 +249,7 @@
           <p>Le iniziative sul territorio polesano e le campagne nazionali della Federazione A.L.I.Ce. Italia.</p>
         </div>
 
-        <div class="news-grid">
+        <div class="news-grid" data-news-grid>
           <article class="news-card">
             <div class="news-card__img">
               <img src="assets/img/activity-community.jpg" alt="Trasporto Passo a prenderti" width="800" height="500" />
@@ -319,19 +319,19 @@
             <ul class="contact-list">
               <li>
                 <strong>Telefono</strong>
-                <a href="tel:+393477883228">+39 347 788 3228</a>
+                <a data-site-phone href="tel:+393477883228">+39 347 788 3228</a>
               </li>
               <li>
                 <strong>Email</strong>
-                <a href="mailto:alice.rovigo@gmail.com">alice.rovigo@gmail.com</a>
+                <a data-site-email href="mailto:alice.rovigo@gmail.com">alice.rovigo@gmail.com</a>
               </li>
               <li>
                 <strong>Sede Legale</strong>
-                [Inserire indirizzo sede legale], Rovigo (RO)
+                <span data-site-address>[Inserire indirizzo sede legale], Rovigo (RO)</span>
               </li>
               <li>
                 <strong>Codice Fiscale &amp; Qualifica</strong>
-                CF: [Inserire Codice Fiscale] &bull; ODV / ETS (RUNTS)
+                CF: <span data-site-cf>[Inserire Codice Fiscale]</span> &bull; ODV / ETS (RUNTS)
               </li>
               <li>
                 <strong>Emergenza Ictus</strong>
@@ -378,10 +378,10 @@
         <div>
           <h4>Recapiti</h4>
           <ul>
-            <li>[Inserire indirizzo], Rovigo (RO)</li>
-            <li>CF: [Inserire Codice Fiscale]</li>
-            <li><a href="tel:+393477883228">Tel. +39 347 788 3228</a></li>
-            <li><a href="mailto:alice.rovigo@gmail.com">alice.rovigo@gmail.com</a></li>
+            <li data-site-address>[Inserire indirizzo], Rovigo (RO)</li>
+            <li>CF: <span data-site-cf>[Inserire Codice Fiscale]</span></li>
+            <li><a data-site-phone href="tel:+393477883228">Tel. +39 347 788 3228</a></li>
+            <li><a data-site-email href="mailto:alice.rovigo@gmail.com">alice.rovigo@gmail.com</a></li>
           </ul>
         </div>
         <div>

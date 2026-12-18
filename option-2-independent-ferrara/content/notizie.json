@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "title": "“Passo a prenderti”: mobilità attrezzata per musicoterapia e AFA",
+      "date": "Villanova del Ghebbo",
+      "category": "Progetti",
+      "image": "assets/img/activity-community.jpg",
+      "summary": "Continua la collaborazione con la Croce Rossa Italiana per accompagnare i partecipanti con disabilità motoria ai nostri laboratori settimanali.",
+      "body": "Il progetto “Passo a prenderti” garantisce un servizio di trasporto attrezzato in convenzione con la Croce Rossa Italiana dedicato alle persone con esiti di ictus.\n\nGrazie a questo servizio, pazienti e familiari possono raggiungere con regolarità i corsi di musicoterapia (contro l'afasia) e di Attività Fisica Adattata (AFA) a Villanova del Ghebbo.\n\nPer informazioni chiama il +39 347 788 3228 o scrivi ad alice.rovigo@gmail.com."
+    },
+    {
+      "title": "Ritmo, melodia e arte in corsia: un ponte tra cura e relazione",
+      "date": "Ospedale San Luca • Trecenta",
+      "category": "Riabilitazione",
+      "image": "assets/img/activity-music.jpg",
+      "summary": "I laboratori di musicoterapia, arteterapia e teatro-terapia proseguono in convenzione con l'Azienda ULSS 5 Polesana presso il polo riabilitativo di Trecenta.",
+      "body": "Presso il reparto di Medicina Fisica e Riabilitazione dell'Ospedale San Luca di Trecenta, A.L.I.Ce. Rovigo ODV affianca i percorsi riabilitativi tradizionali con laboratori espressivi di musicoterapia, arteterapia e teatro-terapia.\n\nUn sostegno concreto al benessere emotivo, cognitivo e comunicativo dei pazienti durante la fase di riabilitazione intensiva."
+    },
+    {
+      "title": "La prevenzione scende in piazza: screening gratuiti in Polesine",
+      "date": "Provincia di Rovigo",
+      "category": "Prevenzione",
+      "image": "assets/img/activity-screening.jpg",
+      "summary": "Controllo gratuito della fibrillazione atriale e della pressione arteriosa con medici e volontari per sensibilizzare i cittadini sui fattori di rischio.",
+      "body": "Durante il Mese della Prevenzione (aprile) e la Giornata Mondiale contro l'Ictus Cerebrale (29 ottobre), A.L.I.Ce. Rovigo ODV organizza incontri informativi e screening gratuiti nelle piazze del Polesine.\n\nControllare pressione arteriosa e fibrillazione atriale è il primo passo per prevenire fino all'80% degli episodi di ictus cerebrale."
+    }
+  ]
+}
