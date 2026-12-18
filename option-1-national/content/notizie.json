@@ -4,7 +4,6 @@
       "title": "“Passo a prenderti”: il trasporto solidale per non restare soli",
       "date": "Attività permanente • Villanova del Ghebbo",
       "category": "Progetti territoriali",
-      "image": "assets/img/news-community.jpg",
       "summary": "Grazie alla collaborazione con la Croce Rossa Italiana, accompagniamo le persone con disabilità post-ictus ai laboratori di musicoterapia e AFA a Villanova del Ghebbo.",
       "body": "Il progetto “Passo a prenderti” nasce per rimuovere una delle barriere più difficili dopo un ictus: la possibilità concreta di uscire di casa e raggiungere le attività associative.\n\nGrazie alla convenzione con la Croce Rossa Italiana, un servizio di trasporto attrezzato accompagna con continuità le persone con disabilità motorie ai percorsi settimanali di musicoterapia (per contrastare l'afasia) e di Attività Fisica Adattata (AFA) attivi a Villanova del Ghebbo.\n\nPer richiedere informazioni sull'accesso al servizio o segnalare un bisogno familiare, contattaci al +39 347 788 3228 o scrivi ad alice.rovigo@gmail.com.",
       "featured": true
@@ -13,7 +12,6 @@
       "title": "Ritmo, melodia e arte in corsia con l'ULSS 5 Polesana",
       "date": "Ospedale San Luca • Trecenta",
       "category": "Riabilitazione",
-      "image": "assets/img/news-music.jpg",
       "summary": "Musicoterapia, arteterapia e teatro-terapia affiancano fisioterapia e logopedia per sostenere la comunicazione e il benessere emotivo dei pazienti ricoverati.",
       "body": "Presso il reparto di Medicina Fisica e Riabilitazione dell'Ospedale San Luca di Trecenta, A.L.I.Ce. Rovigo ODV porta avanti il progetto “Ritmo, melodia e arte in corsia” in convenzione con l'Azienda ULSS 5 Polesana.\n\nI laboratori di musicoterapia, arteterapia e teatro-terapia integrano la riabilitazione clinica intensiva, offrendo ai pazienti colpiti da ictus cerebrale nuovi canali espressivi, stimolo cognitivo-relazionale e un concreto sollievo psicologico lungo il percorso di recupero.",
       "featured": true
@@ -22,7 +20,6 @@
       "title": "Giornate di screening gratuiti contro fibrillazione atriale e ipertensione",
       "date": "Prevenzione in Polesine • Provincia di Rovigo",
       "category": "Eventi e Prevenzione",
-      "image": "assets/img/news-screening.jpg",
       "summary": "Incontri pubblici e controlli gratuiti nelle piazze della provincia di Rovigo per diffondere la cultura della prevenzione e del riconoscimento tempestivo dei sintomi.",
       "body": "Circa l'80% degli ictus cerebrali può essere prevenuto controllando i principali fattori di rischio, in particolare l'ipertensione arteriosa e la fibrillazione atriale.\n\nDurante il Mese della Prevenzione (aprile) e in occasione della Giornata Mondiale contro l'Ictus Cerebrale (29 ottobre), i volontari e i medici collaboratori di A.L.I.Ce. Rovigo ODV organizzano giornate aperte alla cittadinanza con misurazioni gratuite della pressione, rilevazione del battito cardiaco e distribuzione di materiale informativo.",
       "featured": true
@@ -31,10 +28,18 @@
       "title": "Giornata Mondiale contro l'Ictus Cerebrale: “Il tempo è cervello”",
       "date": "29 Ottobre • Campagna Nazionale",
       "category": "Argomento del mese",
-      "image": "assets/img/news-rehab.jpg",
       "summary": "Anche in Polesine A.L.I.Ce. Rovigo ODV aderisce alle iniziative nazionali sui segnali di allarme BE FAST e sull'importanza della chiamata immediata al 112.",
       "body": "Un volto asimmetrico, un braccio che perde forza, parole confuse, vista offuscata o improvvisa perdita di equilibrio sono segnali d'allarme che richiedono un intervento immediato.\n\nRiconoscere subito i sintomi BE FAST e chiamare il 112 permette l'accesso rapido alla Stroke Unit dell'Ospedale Santa Maria della Misericordia di Rovigo, riducendo drasticamente il rischio di esiti invalidanti.",
       "featured": false
+    },
+    {
+      "title": "Test",
+      "date": "Londra domani",
+      "category": "Argomento del mese",
+      "image": "assets/img/uploads/123866.jpg",
+      "summary": "Testo per prova ",
+      "body": "Lorem ipsum Lorem ipsum ",
+      "featured": true
     }
   ]
 }
